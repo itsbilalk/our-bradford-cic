@@ -45,7 +45,7 @@ export default function Home() {
   ];
   return (
     <div className="-2 text-center">
-      <main className="flex flex-col mt-4 pl-2">
+      <main className="flex flex-col mt-4 px-2">
         <div
           className="
     relative h-[520px] w-full
