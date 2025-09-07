@@ -75,7 +75,7 @@ export const Footer = () => {
         </div>
         <div>
           <ArrowRight fontSize="large" />
-          <Link href={""}>Contact</Link>
+          <Link href={"/contact-us"}>Contact</Link>
         </div>
       </nav>
       <h2 className="font-montserrat font-bold text-xl mr-auto ml-3 md:text-2xl">
