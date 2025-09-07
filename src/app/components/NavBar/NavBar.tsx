@@ -44,7 +44,6 @@ export const NavBar = () => {
             <Link href={"/about-us"}>About</Link>
             <Link href={"/impact"}>Impact</Link>
             <Link href={"/our-team"}>Our Team</Link>
-            <Link href={""}>Partner</Link>
             <Link href={""}>Contact</Link>
           </nav>
           <span className="w-full h-1 border-b-1 flex mt-2 border-gray-300 md:hidden"></span>
